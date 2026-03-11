@@ -1,0 +1,28 @@
+ACME Corp Q3 2024 Earnings Call Transcript
+October 28, 2024
+
+OPERATOR: Good afternoon and welcome to ACME Corp's third quarter 2024 earnings conference call.
+
+CEO JANE SMITH: Thank you. Q3 was a strong quarter for ACME. Revenue came in at $2.4 billion, up 12% year over year. Adjusted EPS was $1.85, beating consensus by $0.12. Gross margin expanded 80 basis points to 42.3%.
+
+Our cloud segment grew 34% and now represents 28% of total revenue. We saw particular strength in enterprise accounts, with net revenue retention reaching 118%.
+
+Looking ahead, we are raising full-year revenue guidance to $9.4–$9.6 billion from our prior range of $9.1–$9.3 billion. We expect Q4 EPS in the range of $1.90–$2.00.
+
+CFO MARK LEE: Free cash flow was $380 million in the quarter, up 22% year over year. We repurchased $200 million in shares and ended the quarter with $1.8 billion in cash. Net debt stands at $600 million.
+
+CEO JANE SMITH: We remain cautious about the macroeconomic environment, particularly FX headwinds, which impacted revenue by approximately 150 basis points in the quarter. Supply chain normalization continues to be a tailwind, though semiconductor lead times remain elevated in certain product lines.
+
+ANALYST (Goldman Sachs – Alex Chen): Jane, can you speak to the competitive dynamics in cloud? Are you seeing pricing pressure?
+
+CEO JANE SMITH: Good question, Alex. We have seen some price competition at the low end, but our enterprise segment remains resilient. We differentiate on reliability and integration depth.
+
+ANALYST (Morgan Stanley – Sarah Park): Mark, what's the outlook for margins in 2025 given the investment cycle?
+
+CFO MARK LEE: Sarah, we expect modest operating margin expansion of 50–100 basis points in 2025 as we scale the cloud business, despite continued R&D investment.
+
+ANALYST (JP Morgan – David Huang): Any update on the EMEA regulatory situation?
+
+CEO JANE SMITH: The EMEA data residency requirements are creating some implementation complexity, but we expect compliance by Q1 2025 and do not expect a material revenue impact.
+
+OPERATOR: That concludes today's call. Thank you for participating.
